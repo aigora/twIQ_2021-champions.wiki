@@ -148,3 +148,7 @@ El código del programa esta compuesto por numerosas librerías, estructuras, ca
 * **stdlib.h**: Es el archivo de cabecera de la biblioteca estándar de propósito general del lenguaje de programación C. Contiene los prototipos de funciones de C para gestión de memoria dinámica, control de procesos y otras.
 
 * **time.h**: Relacionado con formato de hora y fecha es un archivo de cabecera de la biblioteca estándar del lenguaje de programación C que contiene funciones para manipular y formatear la fecha y hora del sistema. En este caso lo usamos para poder elegir una opción aleatoria en el simulador del juego.
+
+* * _**Bucles**_
+
+* **do-while**: El bucle do o también llamado ciclo do-while, es una estructura de control de la mayoría de los lenguajes de programación estructurados cuyo propósito es ejecutar un bloque de código y repetir la ejecución mientras se cumpla cierta condición expresada en la cláusula while.
