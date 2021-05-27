@@ -64,7 +64,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 * Si el usuario elige la opción de información de la Champions podrá ver la tabla de los 32 equipos participantes y sus respectivos grupos.
 
 
-![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%202.png)
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%202.png)
 
 2.  _**Elección de grupo**_
 ***
