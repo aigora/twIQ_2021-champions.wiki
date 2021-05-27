@@ -72,7 +72,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 * En esta primera opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
 
-![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%203.png)
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%203.png)
 
 * La primera de las opciones que el usuario puede elegir es ver la alineación de uno de los 4 equipos que componen el grupo.
 
