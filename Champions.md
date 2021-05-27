@@ -125,3 +125,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 * En la última elección tendrá que elegir 3 jugadores de las opciones que les damos, y tendrá que elegir un extremo derecho, un delantero y un extremo izquierdo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2013.png)
+
+* Y por último el usuario podrá ver su once ideal e incluso, si quiere, lo podrá guardar en un fichero.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2014.png)
