@@ -1,0 +1,4 @@
+* El objetivo de este trabajo será el disfrute del jugador en los juegos y podrá seguir a su equipo en todo el recorrido de la Champions, así como las estadísticas de sus jugadores favoritos.
+
+
+*Con este trabajo lo que se puede ver es información sobre la Champions así como estadísticas, equipos, resultados y alineaciones de los equipos. También se podrá jugar a tres magníficos juegos en el que en el primero de ellos podrán jugar dos jugadores, uno de ellos elegirá un equipo y otro jugador elegirá a otro y aleatoriamente ganará uno. Otro de los juegos tratará de que el jugador que juegue podrá decidir como queda la Champions y nuestro último juego tratará de que el jugador pueda realizar su once ideal.
