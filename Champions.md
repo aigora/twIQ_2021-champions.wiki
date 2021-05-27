@@ -105,6 +105,9 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 3- _Si elige la letra_  **O** ---> le llevará al último de nuestros juegos, que trata de la creación del once inicial con los mejores jugadores de Europa.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%208.png)
+* Elección de la letra **S** juego numero 1.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%209.png)
 
 * Elección de la letra **c** juego número 2.
 
