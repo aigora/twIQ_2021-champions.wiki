@@ -129,3 +129,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 * Y por último el usuario podrá ver su once ideal e incluso, si quiere, lo podrá guardar en un fichero.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2014.png)
+
+* Una vez finalizado todo si el usuario quiere salir del programa pulsara la tecla de salir y pondrá fin al programa.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2015.png)
