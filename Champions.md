@@ -54,6 +54,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 El menú tratará de dos opciones:
 
 1.**Información sobre la Champions**
+
 2.**Minijuegos**
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%201.png)
