@@ -105,3 +105,7 @@ La segunda opción que se puede elegir de la primera pantalla es la de jugar a u
 3- _Si elige la letra_  **O** ---> le llevará al último de nuestros juegos, que trata de la creación del once inicial con los mejores jugadores de Europa.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%208.png)
+
+Elección de la letra **c** juego número 2.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%209.png)
