@@ -33,5 +33,5 @@ Este proyecto trata de una información detallada sobre la Champions League 2020
 
 El diagrama de flujo que ponemos a continuación representa el funcionamiento general y las diversas opciones del trabajo.
 
-
+![](https://raw.githubusercontent.com/aigora/twIQ_2021-champions/master/Wiki-Imagenes/Diagrama.png)
 
