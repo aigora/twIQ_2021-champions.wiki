@@ -109,3 +109,9 @@ La segunda opción que se puede elegir de la primera pantalla es la de jugar a u
 Elección de la letra **c** juego número 2.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%209.png)
+
+Elección de la letra **O** juego número 3. Dentro de la elección del juego del once ideal, lo primero que tendrá que hacer será elegir un porteo de entre las varias opciones que les ofrecemos.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2010.png)
+
+En esta elección tendrá que elegir a 4 jugadores de las opciones que les proponemos, y tendrá que elegir un lateral derecho, dos centrales y un lateral izquierdo. 
