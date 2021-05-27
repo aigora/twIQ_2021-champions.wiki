@@ -12,7 +12,7 @@ Este proyecto trata de una información detallada sobre la Champions League 2020
 ***
 
 
- _**OBJETIVOS Y CREACION**_
+ # _**OBJETIVOS Y CREACION**_
 
 
 ***
@@ -27,7 +27,7 @@ Este proyecto trata de una información detallada sobre la Champions League 2020
 ***
 
 
-  _**DIAGRAMA DE FLUJO**_
+  # _**DIAGRAMA DE FLUJO**_
 
 
 ***
@@ -41,7 +41,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 ***
 
 
- _**FUNCIONES DEL PROGRAMA**_
+ # _**FUNCIONES DEL PROGRAMA**_
 
 
 
@@ -49,7 +49,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 
 
-1. _**Menú**_
+1.  _**Menú**_
 ***
 
 
@@ -66,7 +66,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%202.png)
 
-2. _**Elección de grupo**_
+2.  _**Elección de grupo**_
 ***
 
 
@@ -86,14 +86,14 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%206.png)
 
-3. _**Estadísticas**_
+3.  _**Estadísticas**_
 ***
 
 * En esta segunda opción el usuario tendrá una visualización de las estadísticas globales de los jugadores que conforman la Champions league.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%207.png)
 
-4. _**Minijuegos**_
+4.  _**Minijuegos**_
 ***
 
 * La segunda opción que se puede elegir de la primera pantalla es la de jugar a uno de los tres juegos que proponemos:
@@ -135,10 +135,12 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2015.png)
 
 
-5._**COMPONENTES DEL PROGRAMA.C.**_
+5.  _**COMPONENTES DEL PROGRAMA.C.**_
 ***
 
 
 El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros.
 
- *
+ * * _**Librerías**_
+
+* stdio.h
