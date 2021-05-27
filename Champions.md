@@ -139,7 +139,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 ***
 
 
-El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros.
+El código del programa esta compuesto por numerosas librerías, estructuras, bucles, ficheros.
 
  * * _**Librerías**_
 
