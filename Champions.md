@@ -158,3 +158,5 @@ El código del programa esta compuesto por numerosas librerías, estructuras, bu
 * **struct**: es una palabra reservada de C que indica que los elementos que vienen agrupados a continuación entre llaves componen una estructura.
 
 * **char**: El tipo de datos char sirve para representar o contener un solo carácter.
+
+* **int**:permite representar números enteros.Los valores que puede tomar un int son todos los números enteros: ... -3, -2, -1, 0, 1, 2, 3, ...
