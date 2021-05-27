@@ -73,3 +73,7 @@ En esta opción el usuario elegirá el grupo que más le guste y dentro de el gr
 Una de las opciones que el usuario puede elegir es ver la alineación de uno de los equipos que componen el grupo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%204.png)
+
+Otra opción que puede visualizar el usuario es las estadísticas de algunos de los jugadores dentro del grupo.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%205.png)
