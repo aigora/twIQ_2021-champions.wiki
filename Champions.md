@@ -41,7 +41,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 ***
 
 
- _**  FUNCIONES DEL PROGRAMA**_
+ _**FUNCIONES DEL PROGRAMA**_
 
 
 
@@ -51,10 +51,10 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 1. _**Menú**_
 
-El menú tratará de dos opciones:
+Con el menú se dará la bienvenida al usuario a la aplicación y con ello empezará su aventura, El menú tratará de dos opciones:
 
-1.**Información sobre la Champions**
+**1.Si pulsa 1 --->** Le dará al usuario la Información sobre la Champions.
 
-2.**Minijuegos**
+**2.Si pulsa 2 --->** Este le llevará a la pantalla de los Minijuegos.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%201.png)
