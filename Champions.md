@@ -133,3 +133,12 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 * Una vez finalizado todo si el usuario quiere salir del programa pulsara la tecla de salir y pondrá fin al programa.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2015.png)
+
+
+5._**COMPONENTES DEL PROGRAMA.C.**_
+***
+
+
+El código del programa esta compuesto por numerosas librerías, estructuras, cadenas de texto, bucles, ficheros.
+
+ *
