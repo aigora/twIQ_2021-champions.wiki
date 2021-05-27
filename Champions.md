@@ -143,4 +143,8 @@ El código del programa esta compuesto por numerosas librerías, estructuras, ca
 
  * * _**Librerías**_
 
-* stdio.h
+* **stdio.h**: Es la biblioteca estándar del leguaje de programación c, es el archivo de cabecera que contiene las definiciones de macros, las constantes, las declaraciones de funciones y la definición de tipos usados por varias operaciones estándar de entrada y salida.
+
+* **stdlib.h**: Es el archivo de cabecera de la biblioteca estándar de propósito general del lenguaje de programación C. Contiene los prototipos de funciones de C para gestión de memoria dinámica, control de procesos y otras.
+
+* **time.h**: Relacionado con formato de hora y fecha es un archivo de cabecera de la biblioteca estándar del lenguaje de programación C que contiene funciones para manipular y formatear la fecha y hora del sistema. En este caso lo usamos para poder elegir una opción aleatoria en el simulador del juego.
