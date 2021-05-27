@@ -59,7 +59,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
  **2.Si pulsa 2 --->** Este le llevará a la pantalla de los Minijuegos.
 
-https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%201.png
+https://raw.githubusercontent.com/aigora/twIQ_2021-champions/master/Imagenes-Wki/Imagen%201.png
 
 * Si el usuario elige la opción de información de la Champions podrá ver la tabla de los 32 equipos participantes y sus respectivos grupos.
 
