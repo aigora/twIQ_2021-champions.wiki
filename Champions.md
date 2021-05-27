@@ -111,7 +111,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 * Elección de la letra **c** juego número 2.
 
-![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%209.png)
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%2010.png)
 
 * Elección de la letra **O** juego número 3. Dentro de la elección del juego del once ideal, lo primero que tendrá que hacer será elegir un porteo de entre las varias opciones que les ofrecemos.
 
