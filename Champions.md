@@ -80,7 +80,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 * La segunda opción que puede visualizar el usuario es las estadísticas de algunos de los jugadores dentro del grupo.
 
-![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%205.png)
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%205.png)
 
 * La última de las opciones que pude ver el usuario son los resultados de los partidos jugados dentro del mismo grupo y su clasificación.
 
