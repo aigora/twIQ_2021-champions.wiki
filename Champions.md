@@ -69,3 +69,7 @@ Si el usuario elige la opción de información de la Champions podrá ver la tab
 En esta opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%203.png)
+
+Una de las opciones que el usuario puede elegir es ver la alineación de uno de los equipos que componen el grupo.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%204.png)
