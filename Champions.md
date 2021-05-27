@@ -53,7 +53,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 ***
 
 
-Con el menú se dará la bienvenida al usuario a la aplicación y con ello empezará su aventura, El menú tratará de dos opciones:
+* Con el menú se dará la bienvenida al usuario a la aplicación y con ello empezará su aventura, El menú tratará de dos opciones:
 
  **1.Si pulsa 1 --->** Le dará al usuario la Información sobre la Champions.
 
@@ -61,7 +61,7 @@ Con el menú se dará la bienvenida al usuario a la aplicación y con ello empez
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%201.png)
 
-Si el usuario elige la opción de información de la Champions podrá ver la tabla de los 32 equipos participantes y sus respectivos grupos.
+* Si el usuario elige la opción de información de la Champions podrá ver la tabla de los 32 equipos participantes y sus respectivos grupos.
 
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%202.png)
@@ -70,33 +70,33 @@ Si el usuario elige la opción de información de la Champions podrá ver la tab
 ***
 
 
-En esta primera opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
+* En esta primera opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%203.png)
 
-La primera de las opciones que el usuario puede elegir es ver la alineación de uno de los 4 equipos que componen el grupo.
+* La primera de las opciones que el usuario puede elegir es ver la alineación de uno de los 4 equipos que componen el grupo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%204.png)
 
-La segunda opción que puede visualizar el usuario es las estadísticas de algunos de los jugadores dentro del grupo.
+* La segunda opción que puede visualizar el usuario es las estadísticas de algunos de los jugadores dentro del grupo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%205.png)
 
-La última de las opciones que pude ver el usuario son los resultados de los partidos jugados dentro del mismo grupo y su clasificación.
+* La última de las opciones que pude ver el usuario son los resultados de los partidos jugados dentro del mismo grupo y su clasificación.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%206.png)
 
 3. _**Estadísticas**_
 ***
 
-En esta segunda opción el usuario tendrá una visualización de las estadísticas globales de los jugadores que conforman la Champions league.
+* En esta segunda opción el usuario tendrá una visualización de las estadísticas globales de los jugadores que conforman la Champions league.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%207.png)
 
 4. _**Minijuegos**_
 ***
 
-La segunda opción que se puede elegir de la primera pantalla es la de jugar a uno de los tres juegos que proponemos:
+* La segunda opción que se puede elegir de la primera pantalla es la de jugar a uno de los tres juegos que proponemos:
 
 1- _Si elige la letra_ **S** ---> le llevará al primero de los juegos que constará en una simulación multijugador.
 
@@ -106,14 +106,18 @@ La segunda opción que se puede elegir de la primera pantalla es la de jugar a u
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%208.png)
 
-Elección de la letra **c** juego número 2.
+* Elección de la letra **c** juego número 2.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%209.png)
 
-Elección de la letra **O** juego número 3. Dentro de la elección del juego del once ideal, lo primero que tendrá que hacer será elegir un porteo de entre las varias opciones que les ofrecemos.
+* Elección de la letra **O** juego número 3. Dentro de la elección del juego del once ideal, lo primero que tendrá que hacer será elegir un porteo de entre las varias opciones que les ofrecemos.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2010.png)
 
-En esta elección tendrá que elegir a 4 jugadores de las opciones que les proponemos, y tendrá que elegir un lateral derecho, dos centrales y un lateral izquierdo. 
+* En esta elección tendrá que elegir a 4 jugadores de las opciones que les proponemos, y tendrá que elegir un lateral derecho, dos centrales y un lateral izquierdo. 
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2011.png)
+
+* En esta siguiente opción tendrá que elegir 3 jugadores de las opciones que les presentamos, y tendrá que elegir un centrocampista y dos mediocentros.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2012.png)
