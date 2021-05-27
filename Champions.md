@@ -91,7 +91,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 * En esta segunda opción el usuario tendrá una visualización de las estadísticas globales de los jugadores que conforman la Champions league.
 
-![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%207.png)
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%207.png)
 
 4.  _**Minijuegos**_
 ***
