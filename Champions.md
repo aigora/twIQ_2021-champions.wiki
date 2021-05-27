@@ -63,3 +63,9 @@ Si el usuario elige la opción de información de la Champions podrá ver la tab
 
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%202.png)
+
+2. _**Elección de grupo**_
+
+En esta opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%203.png)
