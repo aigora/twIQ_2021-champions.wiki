@@ -36,3 +36,18 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 ![](https://raw.githubusercontent.com/aigora/twIQ_2021-champions/master/Wiki-Imagenes/Diagrama.png)
 
+
+
+***
+
+
+ _**  FUNCIONES DEL PROGRAMA**_
+
+
+
+***
+
+
+
+1. _**Menú**_
+
