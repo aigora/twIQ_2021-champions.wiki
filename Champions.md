@@ -115,3 +115,5 @@ Elección de la letra **O** juego número 3. Dentro de la elección del juego de
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2010.png)
 
 En esta elección tendrá que elegir a 4 jugadores de las opciones que les proponemos, y tendrá que elegir un lateral derecho, dos centrales y un lateral izquierdo. 
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2011.png)
