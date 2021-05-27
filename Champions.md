@@ -70,7 +70,7 @@ Si el usuario elige la opción de información de la Champions podrá ver la tab
 ***
 
 
-En esta opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
+En esta primera opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%203.png)
 
@@ -88,3 +88,7 @@ La última de las opciones que pude ver el usuario son los resultados de los par
 
 3. _**Estadísticas**_
 ***
+
+En esta segunda opción el usuario tendrá una visualización de las estadísticas globales de los jugadores que conforman la Champions league.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%207.png)
