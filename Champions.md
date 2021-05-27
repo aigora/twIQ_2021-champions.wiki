@@ -119,7 +119,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 * En esta elección tendrá que elegir a 4 jugadores de las opciones que les proponemos, y tendrá que elegir un lateral derecho, dos centrales y un lateral izquierdo. 
 
-![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%2011.png)
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%2012.png)
 
 * En esta siguiente opción tendrá que elegir 3 jugadores de las opciones que les presentamos, y tendrá que elegir un centrocampista y dos mediocentros.
 
