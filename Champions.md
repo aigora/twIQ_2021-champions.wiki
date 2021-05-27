@@ -50,6 +50,8 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 
 1. _**Menú**_
+***
+
 
 Con el menú se dará la bienvenida al usuario a la aplicación y con ello empezará su aventura, El menú tratará de dos opciones:
 
@@ -65,15 +67,24 @@ Si el usuario elige la opción de información de la Champions podrá ver la tab
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%202.png)
 
 2. _**Elección de grupo**_
+***
+
 
 En esta opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%203.png)
 
-Una de las opciones que el usuario puede elegir es ver la alineación de uno de los equipos que componen el grupo.
+La primera de las opciones que el usuario puede elegir es ver la alineación de uno de los 4 equipos que componen el grupo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%204.png)
 
-Otra opción que puede visualizar el usuario es las estadísticas de algunos de los jugadores dentro del grupo.
+La segunda opción que puede visualizar el usuario es las estadísticas de algunos de los jugadores dentro del grupo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%205.png)
+
+La última de las opciones que pude ver el usuario son los resultados de los partidos jugados dentro del mismo grupo y su clasificación.
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%206.png)
+
+3. _**Estadísticas**_
+***
