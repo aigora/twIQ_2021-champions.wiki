@@ -98,8 +98,10 @@ En esta segunda opción el usuario tendrá una visualización de las estadístic
 
 La segunda opción que se puede elegir de la primera pantalla es la de jugar a uno de los tres juegos que proponemos:
 
-1- Si elige la letra **S** ---> le llevará al primero de los juegos que constará en una simulación multijugador.
-2- Si elige la letra **C** ---> le llevará a jugar al segundo de los juegos en los que es una creación de la Champions a partir de octavos de final.
-3- Si elige la letra **O** ---> le llevará al último de nuestros juegos, que trata de la creación del once inicial con los mejores jugadores de Europa.
+1- _Si elige la letra_ **S** ---> le llevará al primero de los juegos que constará en una simulación multijugador.
+
+2- _Si elige la letra_ **C** ---> le llevará a jugar al segundo de los juegos en los que es una creación de la Champions a partir de octavos de final.
+
+3- _Si elige la letra_  **O** ---> le llevará al último de nuestros juegos, que trata de la creación del once inicial con los mejores jugadores de Europa.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%208.png)
