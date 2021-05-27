@@ -152,3 +152,9 @@ El código del programa esta compuesto por numerosas librerías, estructuras, bu
 * * _**Bucles**_
 
 * **do-while**: El bucle do o también llamado ciclo do-while, es una estructura de control de la mayoría de los lenguajes de programación estructurados cuyo propósito es ejecutar un bloque de código y repetir la ejecución mientras se cumpla cierta condición expresada en la cláusula while.
+
+* * _**Estructuras**_
+
+* **struct**: es una palabra reservada de C que indica que los elementos que vienen agrupados a continuación entre llaves componen una estructura.
+
+* **char**: El tipo de datos char sirve para representar o contener un solo carácter.
