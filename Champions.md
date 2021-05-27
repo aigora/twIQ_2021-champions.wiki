@@ -58,3 +58,8 @@ Con el menú se dará la bienvenida al usuario a la aplicación y con ello empez
  **2.Si pulsa 2 --->** Este le llevará a la pantalla de los Minijuegos.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%201.png)
+
+Si el usuario elige la opción de información de la Champions podrá ver la tabla de los 32 equipos participantes y sus respectivos grupos.
+
+
+![](https://github.com/aigora/twIQ_2021-champions/blob/master/Wiki-Imagenes/Imagen%202.png)
