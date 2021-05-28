@@ -158,5 +158,9 @@ El código del programa esta compuesto por numerosas librerías, estructuras, bu
 
 * * _**Estructuras**_
 
-* **typedef struct**:
+* **typedef struct**: Es una palabra reservada en el lenguaje de programación C. Su función es asignar un nombre alternativo a tipos existentes, a menudo cuando su declaración normal es aparatosa, potencialmente confusa o probablemente variable de una implementación a otra.
+
+* * _**Ficheros**_
+
+* 
 
