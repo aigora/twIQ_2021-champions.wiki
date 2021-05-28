@@ -162,11 +162,16 @@ El código del programa está compuesto por numerosas librerías, estructuras, f
 
 * * _**Ficheros**_
 
-* r abre un fichero para lectura. Si el fichero no existe devuelve error.
+* **r** abre un fichero para lectura. Si el fichero no existe devuelve error.
 
- w abre un fichero para escritura. Si el fichero no existe se crea, si el fichero existe se destruye y se crea uno nuevo.
+ **w** abre un fichero para escritura. Si el fichero no existe se crea, si el fichero existe se destruye y se crea uno nuevo.
 
 Aquí os dejamos un ejemplo de uno de los ficheros utilizados, abierto en bloc de notas.
 
 > ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Ejemplo-Ficheros.png)
+
+
+* * _**Funciones**_
+
+* **Void Imprimirbanner()**: La utilizamos para la declaración de una función del menú de opciones que está incorporado en el programa.
 
