@@ -129,11 +129,11 @@ El diagrama de flujo siguiente representa el funcionamiento general y las divers
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%2014.png)
 
-* Y por último el usuario podrá ver su once ideal e incluso, si quiere, lo podrá guardar en un fichero.
+* Y por último el usuario podrá ver su once ideal, e incluso podrá consultar su elección en el fichero mencionado. 
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%2015.png)
 
-* Una vez finalizado todo si el usuario quiere salir del programa pulsara la tecla de salir y pondrá fin al programa.
+* Una vez el usuario quiera dejar de jugar o consultar información tendrá que seleccionar la opción de finalización de programa, y éste le llevará al final del mismo. 
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%2016.png)
 
@@ -142,7 +142,7 @@ El diagrama de flujo siguiente representa el funcionamiento general y las divers
 ***
 
 
-El código del programa esta compuesto por numerosas librerías, estructuras, bucles, ficheros.
+El código del programa está compuesto por numerosas librerías, estructuras, funciones, bucles, ficheros.
 
  * * _**Librerías**_
 
