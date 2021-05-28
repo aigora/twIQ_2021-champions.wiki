@@ -74,35 +74,35 @@ El diagrama de flujo siguiente representa el funcionamiento general y las divers
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%203.png)
 
-* La primera de las opciones que el usuario puede elegir es ver la alineación de uno de los 4 equipos que componen el grupo.
+* Las primeras 4 opciones te dan la posibilidad de ver las alineaciones de los respectivos equipos del grupo. 
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%204.png)
 
-* La segunda opción que puede visualizar el usuario es las estadísticas de algunos de los jugadores dentro del grupo.
+* Eligiendo la quinta opción el usuario podrá visualizar las estadísticas de algunos de los jugadores dentro del grupo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%205.png)
 
-* La última de las opciones que pude ver el usuario son los resultados de los partidos jugados dentro del mismo grupo y su clasificación.
+* Con la opción 6 el usuario podrá consultar los resultados de los partidos jugados dentro del grupo y la clasificación del mismo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%206.png)
 
 3.  _**Estadísticas**_
 ***
 
-* En esta segunda opción el usuario tendrá una visualización de las estadísticas globales de los jugadores que conforman la Champions league.
+* En esta segunda opción el usuario podrá dsifrutar de una visualización directa de las estadísticas globales de los jugadores que conforman la Champions league.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%207.png)
 
 4.  _**Minijuegos**_
 ***
 
-* La segunda opción que se puede elegir de la primera pantalla es la de jugar a uno de los tres juegos que proponemos:
+* La segunda opción te dirigirá a otro menú con la elección de tres diferentes juegos que proponemos:
 
-1- _Si elige la letra_ **S** ---> le llevará al primero de los juegos que constará en una simulación multijugador.
+1- _Si elige la letra_ **S** ---> te llevará al primero de los juegos, que constará de una simulación de partido multijugador.
 
-2- _Si elige la letra_ **C** ---> le llevará a jugar al segundo de los juegos en los que es una creación de la Champions a partir de octavos de final.
+2- _Si elige la letra_ **C** ---> podrá ir creando su propia Champions a partir de los octavos de final que se han dado este año eligiendo el ganador en cada enfrentamiento.
 
-3- _Si elige la letra_  **O** ---> le llevará al último de nuestros juegos, que trata de la creación del once inicial con los mejores jugadores de Europa.
+3- _Si elige la letra_  **O** ---> te llevará al último de nuestros juegos, que trata de la elección del mejor once de la competición según su criterio.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%208.png)
 * Elección de la letra **S** juego numero 1.
