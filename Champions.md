@@ -171,7 +171,8 @@ Aquí os dejamos un ejemplo de uno de los ficheros utilizados, abierto en bloc d
 > ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Ejemplo-Ficheros.png)
 
 
-* * _**Funciones**_
+* * _**Funciones**_: Las utilizamos para la declaración de una función de algunos menús de opciones que están incorporado en el programa.
 
-* **Void Imprimirbanner()**: La utilizamos para la declaración de una función del menú de opciones que está incorporado en el programa.
+* **Void ImprimirBanner()**
+* **Void ImprimirMenu()**
 
