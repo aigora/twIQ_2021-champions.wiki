@@ -32,7 +32,7 @@ Este proyecto trata de una información detallada sobre la Champions League 2020
 
 ***
 
-El diagrama de flujo que ponemos a continuación representa el funcionamiento general y las diversas opciones del trabajo.
+El diagrama de flujo siguiente representa el funcionamiento general y las diversas opciones del trabajo.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Diagrama.png)
 
@@ -53,15 +53,15 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 ***
 
 
-* Con el menú se dará la bienvenida al usuario a la aplicación y con ello empezará su aventura, El menú tratará de dos opciones:
+* Con el menú se dará la bienvenida al usuario y con ello empezará su recorrido. El menú tratará de dos opciones:
 
- **1.Si pulsa 1 --->** Le dará al usuario la Información sobre la Champions.
+ **1.Si pulsa 1 --->** Le proporcionará al usuario Información sobre la Champions.
 
- **2.Si pulsa 2 --->** Este le llevará a la pantalla de los Minijuegos.
+ **2.Si pulsa 2 --->** Este le llevará al menú de los Minijuegos.
 
 ![](https://raw.githubusercontent.com/aigora/twIQ_2021-champions/master/Imagenes-Wki/Imagen%201.png)
 
-* Si el usuario elige la opción de información de la Champions podrá ver la tabla de los 32 equipos participantes y sus respectivos grupos.
+* Si el usuario elige la opción de información de la Champions podrá ver la tabla de los 8 grupos y sus respectivos equipos.
 
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%202.png)
@@ -70,7 +70,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 ***
 
 
-* En esta primera opción el usuario elegirá el grupo que más le guste y dentro de el grupo podrá elegir entre otras alternativas.
+* En esta primera opción el usuario elegirá el grupo que más le guste y dentro de él podrá elegir entre otras alternativas.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%203.png)
 
