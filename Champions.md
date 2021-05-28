@@ -109,7 +109,7 @@ El diagrama de flujo que ponemos a continuación representa el funcionamiento ge
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%209.png)
 
-* Elección de la letra **c** juego número 2.
+* Elección de la letra **C** juego número 2.
 
 ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Imagen%2010.png)
 
