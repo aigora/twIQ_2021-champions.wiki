@@ -168,3 +168,5 @@ El código del programa esta compuesto por numerosas librerías, estructuras, bu
 
 Aquí os dejamos un ejemplo de uno de los ficheros utilizados, abierto en bloc de notas.
 
+> ![](https://github.com/aigora/twIQ_2021-champions/blob/master/Imagenes-Wki/Ejemplo-Ficheros.png)
+
