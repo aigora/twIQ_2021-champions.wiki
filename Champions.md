@@ -162,5 +162,9 @@ El código del programa esta compuesto por numerosas librerías, estructuras, bu
 
 * * _**Ficheros**_
 
-* 
+* r abre un fichero para lectura. Si el fichero no existe devuelve error.
+
+ w abre un fichero para escritura. Si el fichero no existe se crea, si el fichero existe se destruye y se crea uno nuevo.
+
+Aquí os dejamos un ejemplo de uno de los ficheros utilizados, abierto en bloc de notas.
 
